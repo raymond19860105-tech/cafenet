@@ -245,10 +245,6 @@
     let selectedIds = new Set();
     let sortDescending = true;
 
-    const currentPage = location.pathname.split("/").pop();
-    if (sessionStorage.getItem("systemAdminAuthenticated") !== "true") {
-      location.replace("login.html?next=" + encodeURIComponent(currentPage));
-    }
 
     const form = document.getElementById("filterForm");
     const rowsEl = document.getElementById("tableRows");
